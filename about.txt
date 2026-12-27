@@ -1,1 +1,5 @@
-Remote version of college information
+Welcome to our college.
+
+Our college provides quality education.
+
+Local and remote changes have been successfully resolved.
